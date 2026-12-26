@@ -50,6 +50,8 @@ Key Areas of Analysis
 - Airline market share
 - Flight delay trends
 - On-time performance over time
+<img width="544" height="308" alt="image" src="https://github.com/user-attachments/assets/92a763f7-6007-4bf1-a3f2-2010568e0365" />
+
 
  Project Highlights
 
